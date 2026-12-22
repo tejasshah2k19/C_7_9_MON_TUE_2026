@@ -58,6 +58,178 @@ player
         totalWickets 
 
 
+----------------------------------------------------------------------------------------
+
+
+int a; //integer value 
+
+float b; //real value - fraction - float value 
+
+
+
+normal variable 
+
+pointer variable ---- memory address 
+
+symbol --->  * 
+
+
+int a; 
+int *c; 
+
+
+reference variable 
+
+
+
+
+unsigned int 
+
+10 -> 
+-10 -> 
+
+
+
+
+int -> 2 byte -> 16bit -> 2^16 -> 65536
+
+        neg                                     post 
+        -32768               0                  +32767 
+
+a = 35000 
+
+
+unsigned int a; // 2 byte -> 16 bit -> 65536  { 0 to  65535 }  
+
+unsigned int b = 65537;
+
+pf(b); => g.v 
+
+
+int 
+unsigned int
+long int 
+unsigned long int 
+
+
+
+question : addition of two numbers using pointers. 
+
+a = 10
+b = 20
+
+p , q 
+------------------------------------------------------------------
+
+int a=10; 
+int *p; 
+int **q; 
+
+p = &a; 
+q = &p; 
+
+                address                 value 
+a               5000                    10
+*p              6000                    5000 
+**q             4000                    6000 
+
+        stack 
+
+
+pf      a       10
+pf      &a      5000
+pf      p       5000
+pf      &p      6000 
+pf      q       6000
+pf      &q      4000
+pf     *q       5000
+pf      **q     10         
+
+---------------------------------------------------------------------------------
+
+
+swap(int a,int b)
+        swap logic
+
+swapHack(int *,int *q)
+        swap 
+main 
+        a =10
+        b=20 
+        pf a b 
+        swap(a,b); 
+        pf a b 
+
+
+         a =10
+        b=20 
+        pf a b 
+        swapHack(&a,&b); 
+        pf a b 
+---------------------------------------------------------------------------------
+
+
+array --> 
+                single variable multiple values 
+
+
+                int arr[5];
+
+                //index   arr[0]  arr[1] arr[2] arr[3] arr[4]
+
+                printf("\nEnter 5 values");
+                scanf("%d%d%d%d%d",&arr[0],&arr[1],&arr[2],&arr[3],&arr[4]); 
+
+
+                printf("\n%d %d %d %d %d",arr[0],arr[1],arr[2],arr[3],arr[4]); 
+
+
+
+
+                #define SIZE  3         
+
+                int arr[SIZE];
+
+                printf("\nEnter 5 values");
+                
+                for(i=0;i<SIZE;i++){
+                        scanf("%d",&arr[i]);
+                }
+
+                printf("\nArray Elements : ");
+                for(i=0;i<SIZE;i++){
+                        printf(" %d ",arr[i]);
+                }
+
+-----------------------------------------------------------------------------------
+
+structure --> 
+
+        collection of multiple data items 
+
+
+        struct  student{
+                char name[30];
+                int maths,sci,eng; 
+        };
+
+
+
+        struct student s; 
+
+        //pointer 
+        
+----------------------------------------------------------------
+
+ 
+
+
+
+
+
+
+
+        
 
 
 
